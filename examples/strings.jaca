@@ -1,0 +1,4 @@
+# Concatena textos e imprime a saudacao.
+saudacao = "Ola, ";
+nome = "Jaca";
+print(saudacao + nome);

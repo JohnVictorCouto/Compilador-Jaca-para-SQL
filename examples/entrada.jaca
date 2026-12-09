@@ -1,0 +1,3 @@
+# Le um numero e imprime o valor recebido.
+read(valor);
+print(valor);

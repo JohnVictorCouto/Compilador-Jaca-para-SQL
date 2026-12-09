@@ -1,0 +1,7 @@
+# Usa um valor booleano em uma condicao e na saida.
+ativo = true;
+if (ativo) then {
+    print(ativo);
+} else {
+    print(false);
+}

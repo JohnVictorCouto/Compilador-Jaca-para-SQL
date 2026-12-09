@@ -1,0 +1,15 @@
+function dobro(valor: number): number {
+    return valor * 2;
+}
+
+function saudacao(nome: string): string {
+    return "Ola, " + nome;
+}
+
+procedure mostrar(texto: string, valor: number) {
+    print(texto);
+    print(valor);
+}
+
+numero = 21;
+mostrar(saudacao("Jaca"), dobro(numero));

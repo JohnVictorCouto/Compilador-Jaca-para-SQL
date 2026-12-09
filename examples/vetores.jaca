@@ -1,0 +1,7 @@
+# Percorre um vetor numerico com indice iniciado em zero.
+valores = [10, 20, 30];
+i = 0;
+while (i < 3) {
+    print(valores[i]);
+    i = i + 1;
+}

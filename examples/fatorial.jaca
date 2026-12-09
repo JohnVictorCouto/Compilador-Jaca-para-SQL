@@ -1,0 +1,8 @@
+# Calcula o fatorial de cinco usando um laco.
+n = 5;
+f = 1;
+while (n > 1) {
+    f = f * n;
+    n = n - 1;
+}
+print(f);
